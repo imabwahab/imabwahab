@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Abdul Wahab 👋
 
-<!--
-**imabwahab/imabwahab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer at Algotix AI, building production B2B SaaS end to end in TypeScript and Node.
+Most of my work lives in private repos — billing systems, multi-tenant platforms, and real-time call pipelines.
 
-Here are some ideas to get you started:
+**What I build**
+Payment and subscription systems · Multi-tenant SaaS with strict tenant isolation · REST APIs and real-time services · Telephony and LLM pipelines on production data
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack**
+TypeScript · Node / NestJS / Express · React / Next.js · PostgreSQL / Supabase / Prisma · Redis · Docker · GCP (Cloud Run) · GitHub Actions · Jest
+
+**Reach me**
+[LinkedIn](https://www.linkedin.com/in/im-abdul-wahab) · imabwahab56@gmail.com
